@@ -8,6 +8,7 @@
     "lucide-react": "^0.400.0"
   },
   "scripts": {
-    "build": "echo 'Build process ready'"
+    "build": "npm install && vite build",
+    "start": "vite preview"
   }
 }
